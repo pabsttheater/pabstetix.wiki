@@ -1,5 +1,3 @@
-# Ads System
-
 PTG site uses the following WP files, plugins, and third party services to deliver ads:
 
 1. Google Ad Manager (GAM) - this our ad management platform. It allows us to create ad units, ad placements (groups), creative, and target it to various pages using GAM variables. **For each ad placement**, GAM generates two blocks of code. The first loads GAM service code, then code that defines the ad placement (both javascript). The second code block is placed in the view where we want the ad to display, and it references the matching id specified in the header code.
